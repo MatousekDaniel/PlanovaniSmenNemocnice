@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "name": "Sestřička"
+    },
+    {
+      "name": "Chirurg"
+    },
+    {
+      "name": "Psycholog"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "date": "2026-12-28",
+      "shift": "denni",
+      "count": 1,
+      "qualifications": [
+        {
+          "name": "Chirurg",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "shift": "nocni",
+      "count": 1,
+      "qualifications": []
+    },
+    {
+      "date": "2026-12-29",
+      "shift": "denni",
+      "count": 1,
+      "qualifications": []
+    },
+    {
+      "date": "2026-12-29",
+      "shift": "nocni",
+      "count": 1,
+      "qualifications": []
+    },
+    {
+      "date": "2026-12-30",
+      "shift": "denni",
+      "count": 1,
+      "qualifications": []
+    },
+    {
+      "date": "2026-12-30",
+      "shift": "nocni",
+      "count": 1,
+      "qualifications": []
+    },
+    {
+      "date": "2026-12-31",
+      "shift": "denni",
+      "count": 1,
+      "qualifications": []
+    },
+    {
+      "date": "2026-12-31",
+      "shift": "nocni",
+      "count": 1,
+      "qualifications": []
+    },
+    {
+      "date": "2027-01-01",
+      "shift": "denni",
+      "count": 1,
+      "qualifications": []
+    },
+    {
+      "date": "2027-01-01",
+      "shift": "nocni",
+      "count": 1,
+      "qualifications": []
+    },
+    {
+      "date": "2027-01-02",
+      "shift": "denni",
+      "count": 1,
+      "qualifications": []
+    },
+    {
+      "date": "2027-01-02",
+      "shift": "nocni",
+      "count": 1,
+      "qualifications": []
+    },
+    {
+      "date": "2027-01-03",
+      "shift": "denni",
+      "count": 1,
+      "qualifications": []
+    },
+    {
+      "date": "2027-01-03",
+      "shift": "nocni",
+      "count": 1,
+      "qualifications": []
+    }
+  ]
+}

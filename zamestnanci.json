@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "id": "1798837818000398000",
+      "name": "Adam",
+      "qualifications": [],
+      "no_night": [],
+      "unavailable": {},
+      "cannot_with": [],
+      "must_with": [],
+      "can_with": [],
+      "min_shifts": 0,
+      "max_shifts": 9999
+    },
+    {
+      "id": "1798837823092398100",
+      "name": "Barbora",
+      "qualifications": [],
+      "no_night": [],
+      "unavailable": {},
+      "cannot_with": [],
+      "must_with": [],
+      "can_with": [],
+      "min_shifts": 0,
+      "max_shifts": 9999
+    },
+    {
+      "id": "1798838908968321500",
+      "name": "Cyril",
+      "qualifications": [
+        "Chirurg"
+      ],
+      "no_night": [],
+      "unavailable": {},
+      "cannot_with": [],
+      "must_with": [],
+      "can_with": [],
+      "min_shifts": 0,
+      "max_shifts": 9999
+    }
+  ]
+}
